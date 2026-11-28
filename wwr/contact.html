@@ -47,17 +47,18 @@
 
             <div class="employee-grid">
                 <figure>
-                    <img src="images/employee1.png" alt="Portrait of the company manager">
+                    <img src="images/employee1.jpg" alt="Portrait of the company manager">
                     <figcaption>Company Manager</figcaption>
                 </figure>
 
                 <figure>
-                    <img src="images/employee2.png" alt="Portrait of a rafting guide">
+                    <img src="images/employee2.jpg" alt="Portrait of a rafting guide">
                     <figcaption>Head Rafting Guide</figcaption>
                 </figure>
 
                 <figure>
-                    <img src="images/employee3.png" alt="Portrait of a customer service representative">
+                    <img src="images/employee3.jpg
+                    " alt="Portrait of a customer service representative">
                     <figcaption>Customer Service Representative</figcaption>
                 </figure>
             </div>
@@ -78,21 +79,22 @@
 
                 <fieldset>
                     <legend>What is the purpose of your message?</legend>
-
-                    <label>
-                        <input type="radio" name="purpose" value="General Inquiry" required>
+                    <label for="general">
+                        <input type="radio" id="general" name="purpose" value="General Inquiry" required>
                         General Inquiry
                     </label>
 
-                    <label>
-                        <input type="radio" name="purpose" value="Reservation Question">
+                    <label for="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="Reservation Question">
                         Reservation Question
                     </label>
 
-                    <label>
-                        <input type="radio" name="purpose" value="Website Suggestion">
+                    <label for="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="Website Suggestion">
                         Website Suggestion
                     </label>
+
+
                 </fieldset>
 
                 <label for="message">Your Message:</label>
